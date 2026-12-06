@@ -6,7 +6,7 @@ This is the command dashboard build: the Command Center front page plus `/counci
 
 ## Live
 
-[https://keywebco.github.io/nextxus-emmy-board/](https://keywebco.github.io/nextxus-emmy-board/)
+[https://next-xus.net/nextxus-emmy-board/](https://next-xus.net/nextxus-emmy-board/)
 
 ## What's inside
 
@@ -23,4 +23,4 @@ Static files can be served via GitHub Pages or any static host. The backend requ
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
